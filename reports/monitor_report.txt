@@ -1,0 +1,38 @@
+==========================================
+SQL Server Monitor Report
+Time: 2026-12-16 18:33:19
+==========================================
+
+--- 1. 当前连接数 ---
+active_user_sessions
+--------------------
+1
+
+(1 rows affected)
+
+--- 2. 当前阻塞 ---
+session_id|blocking_session_id|wait_type|wait_time|command
+----------|-------------------|---------|---------|-------
+
+(0 rows affected)
+
+--- 3. 慢查询 Top 5 ---
+query_hash|avg_cpu_time
+----------|------------
+0xB73F08C530DF6C1E|1229
+0x34B860B73AD37BC6|717
+0x702E85594F0FB3B7|594
+0xC773A87AB851971E|588
+0xCEC5E806376ABA10|523
+
+(5 rows affected)
+
+--- 4. 数据库大小 ---
+db_name|size_mb
+-------|-------
+PracticeDB|16
+PracticeDB_Restored|16
+
+(2 rows affected)
+==========================================
+Report saved to: /root/SQL-server/reports/monitor_report.txt

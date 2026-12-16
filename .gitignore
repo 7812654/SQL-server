@@ -1,0 +1,6 @@
+*.bak
+*.mdf
+*.ldf
+*.ndf
+*.log
+__pycache__/
